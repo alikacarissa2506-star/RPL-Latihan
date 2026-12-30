@@ -31,5 +31,8 @@ function hurufMutu(nilai) {
     if (nilai >= 70) {
         return "B";
     }
-    return "C";
+    if (nilai >= 55) {
+        return "C";
+    }
+    return "D";
 }
